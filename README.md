@@ -120,7 +120,7 @@ In lab mode, `window.sqBgLab.api` exposes `settings`, `sections`, `renderAll()`,
 - **Old tuning keeps coming back:** the panel restores from localStorage. Use **Reset section**, or clear `sqBgLab:<hostname>` in localStorage.
 
 ### Deployed on
-- Buildkin (buildkin.squarespace.com) — lab used to choose the hero treatment; hero blueprint grid shipped as CSS-only (Custom CSS section 06).
+- One client site — lab used to choose the hero treatment; hero blueprint grid shipped as CSS-only (Custom CSS section 06).
 
 ### Changelog
 - **1.1.0** — Accent and ink read from the Squarespace palette (Auto by default); palette swatches in the lab panel.
